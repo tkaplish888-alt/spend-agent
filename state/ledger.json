@@ -1,10 +1,10 @@
 {
   "label": "synthetic data",
   "mode": "demo",
-  "week": 4,
+  "week": 5,
   "daily_budgets": {
     "google_search": 600,
-    "meta": 400.0,
+    "meta": 340.0,
     "linkedin": 0.0,
     "email": 40
   },
@@ -43,6 +43,19 @@
       "run": 4,
       "data_end": "2026-11-21",
       "moves": []
+    },
+    {
+      "run": 5,
+      "data_end": "2026-11-28",
+      "moves": [
+        {
+          "channel": "meta",
+          "from": 400.0,
+          "to": 340.0,
+          "reason": "Last-click CPA $60 to ~$100 since 10-02 (last 3 wks $102 vs $77 earlier, +33%); ROAS 1.78 vs 1.5 target, 3 straight weeks of 1.7-1.95. Self-reported 'Instagram or Facebook ad' fell from ~19% (Aug) to 3% (latest week). Models still put it at 2.6-4.1 ROAS, so only a 15% trim, not a pause, pending the holdout.",
+          "confidence": "low"
+        }
+      ]
     }
   ]
 }

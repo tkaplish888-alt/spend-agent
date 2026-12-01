@@ -1,27 +1,27 @@
 *Synthetic data throughout.*
 
 ## Last week's moves
-None. Account spend went from $7,407 to $7,261 and conversions from 363 to 348, which is just drift.
+First-run-style check: run 4 made no budget moves, so there is nothing to judge. It recommended a Meta holdout test, which is still outstanding. Account spend was $7,425 and 332 conversions, vs $7,261 and 348 the week before.
 
 ## What's happening
-- **Meta:** last-7-day CPA is $113 (ROAS 1.59) vs $94 for the prior 4-week average. CPA has been about $98 since 10-02, up from $60. Spend is flat to falling, from $3,535 to $2,393 per week. Last-click ROAS is barely above the 1.5 target. Every attribution model puts it at 2.6 to 4.1, so a cut isn't justified.
-- **Email:** CPA is $22.87 vs $16.70 earlier (+37%) on flat spend of about $280 per week. ROAS is still 8.0 to 8.4, and the models put it at 9.6 to 52.5. I'm not trimming: it is far above target and tiny, and the drop looks like list fatigue.
-- **Google Search:** CPA is $16.23 (ROAS 11.7), better than the prior average of $17.62. Spend is $4,154 per week.
-- **LinkedIn:** paused since 11-02 with no spend. It had 0 conversions on about $5,030 in the two weeks before the pause.
-- **Direct:** 54 conversions last week vs a 58 average and a 71 peak. Self-reported AI answers are still above the August level (ChatGPT 15% in the latest week vs 2% to 6% in August).
+- **Meta:** CPA is $113.78 (last 7 days) vs $98.25 for the prior 4-week average. It was ~$60 before 10-02. ROAS is 1.78 vs the 1.5 target. Self-reported "Instagram or Facebook ad" fell from 19% (Aug) to 3%.
+- **Google Search:** $4,302 spend, 240 conversions, CPA $17.93, ROAS 10.5. Stable, and the 3-week CPA is $16.54 vs $18.10 earlier.
+- **Email:** CPA $25 vs $22. It is small ($278/wk), and the models rate it at 5-52 ROAS.
+- **LinkedIn:** paused, $0 spend. It had 0 conversions on $5.0K over the two weeks before the pause.
+- **Direct:** 56 conversions vs a prior-4-week average of 60 (peak 71). Spend is $0. AI-related self-reports are 28% in the latest week vs 4% in early Aug. Untracked AI referrals are the likely driver, not paid media.
 
 ## Moves
-No changes. Google $600/day, Meta $400/day, Email $40/day, LinkedIn $0.
+- Meta: $400 to $340/day (-15%). The CPA is up 33% over 3 weeks and about 66% since 10-02. Every model still puts ROAS above target, so this is a trim and not a pause.
+- No other changes: Google, Email and LinkedIn are unchanged.
 
 ## Where the models disagree
-- **Google:** credit share is 39.7% (first-touch) to 69.0% (last-touch), and ROAS is 5.9 to 10.3. Every model is above target.
-- **Email:** credit is 4.1% to 22.2%.
-- **Meta:** credit is 13.3% to 21.1%.
-- **LinkedIn:** ROAS is 1.04 (last-touch) to 2.29 (first-touch). Its recent zero results are the reason it stays paused.
+- Meta ROAS is 2.56 (last-touch) to 4.11 (first-touch). All are above 1.5, but the last-click view is getting close to the target.
+- Google credit is 40% (first-touch) to 69% (last-touch), and ROAS is 6.0-10.4. It is well above target either way.
+- Email credit is 4% to 22%.
+- LinkedIn ROAS is 1.04 (last-touch) to 2.35 (first-touch), so it is unresolved. It is paused, which costs little to reverse.
 
 ## Test to run
-1. **Meta geo holdout (new):** pause it in about 20% of matched regions for 3 to 4 weeks. Compare total conversions, direct included. Cut Meta if the drop is smaller than the roughly 25 conversions per week it claims, pro-rated.
-2. **Google holdout (from last week, still open):** a 50% cut in about 20% of regions.
+Meta geo holdout (~20% of regions, 3-4 weeks), with the rest at $340/day. Measure total conversions, direct and self-reported Meta answers. If the held-out regions lose fewer than ~25 conversions/week pro-rated, cut Meta further. If they lose that many or more, restore the budget.
 
 ## Confidence
-Medium. I'd cut Meta if its last-click ROAS stays below 1.5 for 2 more weeks or the holdout shows low incrementality. I'd revisit email if its CPA passes $25. Direct may rise again if AI-sourced answers climb.
+Medium overall; low on the Meta trim. I would move toward a deeper Meta cut if the holdout shows less than the claimed lift, or if ROAS drops below 1.5 for two weeks. I would restore Meta if the holdout shows a full drop. A fall in direct without a change in AI self-reports would weaken the AI explanation.

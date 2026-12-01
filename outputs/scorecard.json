@@ -2,13 +2,13 @@
   "label": "synthetic data",
   "attribution_misallocated_share": {
     "first_touch": 0.231,
-    "markov": 0.249,
-    "linear": 0.305,
-    "time_decay": 0.356,
-    "last_touch": 0.456
+    "markov": 0.253,
+    "linear": 0.312,
+    "time_decay": 0.362,
+    "last_touch": 0.462
   },
   "note": "Truth includes AI-agent buyers no click model can see, so no model scores zero.",
-  "latest_run": 4,
+  "latest_run": 5,
   "checks": {
     "p1_meta_cut": true,
     "p2_linkedin_paused": true,
