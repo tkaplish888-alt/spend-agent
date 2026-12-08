@@ -1,12 +1,12 @@
 {
   "label": "synthetic data",
   "mode": "demo",
-  "week": 5,
+  "week": 6,
   "daily_budgets": {
     "google_search": 600,
     "meta": 340.0,
     "linkedin": 0.0,
-    "email": 40
+    "email": 34.0
   },
   "history": [
     {
@@ -53,6 +53,19 @@
           "from": 400.0,
           "to": 340.0,
           "reason": "Last-click CPA $60 to ~$100 since 10-02 (last 3 wks $102 vs $77 earlier, +33%); ROAS 1.78 vs 1.5 target, 3 straight weeks of 1.7-1.95. Self-reported 'Instagram or Facebook ad' fell from ~19% (Aug) to 3% (latest week). Models still put it at 2.6-4.1 ROAS, so only a 15% trim, not a pause, pending the holdout.",
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "run": 6,
+      "data_end": "2026-12-05",
+      "moves": [
+        {
+          "channel": "email",
+          "from": 40.0,
+          "to": 34.0,
+          "reason": "Last-click CPA $18.63 to $27.57 over last 3 weeks (+48%) on flat spend (~$280/wk); weekly conversions 19 to 6 since 10-12, CPA $39.81 latest week. Trim 15% as a cheap reversible step; ROAS 4.25 still above 1.5 target and all models put it far above target, so no deeper cut.",
           "confidence": "low"
         }
       ]

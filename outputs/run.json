@@ -1,46 +1,51 @@
 {
-  "run": 5,
-  "ran_at": "2026-12-01T06:05:16+00:00",
-  "data_end": "2026-11-28",
-  "headline": "Meta is trimmed 15% ($400 to $340/day) as its CPA is up from $60 to about $100; direct stays elevated at 48-56/week with no paid spend behind it, and self-reports point to AI assistants, not paid channels.",
+  "run": 6,
+  "ran_at": "2026-12-08T04:36:14+00:00",
+  "data_end": "2026-12-05",
+  "headline": "Email is the one channel decaying on flat spend (CPA $18.63 to $27.57, +48%) so it's trimmed 15% with a holdout test, while Meta's trim helped (CPA $114 to $85) and LinkedIn stays paused.",
   "confidence": "medium",
   "moves": [
     {
-      "channel": "meta",
-      "from": 400.0,
-      "to": 340.0,
-      "reason": "Last-click CPA $60 to ~$100 since 10-02 (last 3 wks $102 vs $77 earlier, +33%); ROAS 1.78 vs 1.5 target, 3 straight weeks of 1.7-1.95. Self-reported 'Instagram or Facebook ad' fell from ~19% (Aug) to 3% (latest week). Models still put it at 2.6-4.1 ROAS, so only a 15% trim, not a pause, pending the holdout.",
+      "channel": "email",
+      "from": 40.0,
+      "to": 34.0,
+      "reason": "Last-click CPA $18.63 to $27.57 over last 3 weeks (+48%) on flat spend (~$280/wk); weekly conversions 19 to 6 since 10-12, CPA $39.81 latest week. Trim 15% as a cheap reversible step; ROAS 4.25 still above 1.5 target and all models put it far above target, so no deeper cut.",
       "confidence": "low",
       "applied": true
     }
   ],
   "tests": [
     {
-      "channel": "meta",
-      "hypothesis": "Meta last-click ROAS is 1.78 (target 1.5) and CPA is up from $60 to ~$100, while models say 2.6-4.1 ROAS. Self-reports say Meta's influence is shrinking. A holdout will show how many conversions Meta actually causes.",
-      "design": "Geo holdout: pause Meta in ~20% of matched regions for 3-4 weeks, with the rest at the trimmed $340/day. Measure total conversions (Meta, direct, Google brand search) and self-reported 'Instagram or Facebook ad' in held-out vs control regions. If held-out regions lose fewer than ~25 conversions/week pro-rated (what Meta claims), cut Meta further. If they lose that many or more, restore the budget."
+      "channel": "email",
+      "hypothesis": "Email last-click conversions fell from 19 to 6/week (CPA $14.60 to $39.81) while models credit it 4-22% of conversions (implied ROAS 9-51). Either the list or creative is fatiguing, or email's value is assist-only and last-click understates it.",
+      "design": "Randomly hold out 20% of the email audience for 4 weeks while the rest receive normal sends. Measure total conversions per recipient across all channels (email, direct, Google brand) and self-reported 'Your newsletter' answers in holdout vs treated. If the treated group converts <10% more, cut email further; if materially more, restore the budget and refresh creative/list."
     }
   ],
   "flag_verdicts": [
     {
       "flag_id": "F1",
-      "verdict": "act",
-      "reason": "Meta CPA is $60 to $100 since 10-02. Last 3 weeks are $102 vs $77 earlier. ROAS is 1.78 against a 1.5 target. Self-reported Meta share fell from ~19% to 3%. Trimmed 15% and holdout test re-recommended. Models give 2.6-4.1 ROAS, so no deeper cut."
+      "verdict": "watch",
+      "reason": "Meta CPA is still above the $60 baseline but the shift is not worsening: 3-week CPA $100 vs $95 earlier, and last week $85 after the trim. ROAS 2.04-2.11 vs 1.5 target, and every model gives 2.5-4.1. Hold at $340/day pending the geo holdout."
     },
     {
       "flag_id": "F2",
       "verdict": "dismiss",
-      "reason": "LinkedIn has been paused since the week of 11-02 and spend is $0. It had 0 conversions on about $5.0K over the weeks of 10-19 and 10-26. The waste has already been stopped. Keep it paused; models put it at 1.0-2.3 ROAS, so there is no case to restart it."
+      "reason": "LinkedIn was paused after 2026-10-26 and has had $0 spend and 0 conversions for 5 weeks. The flag is stale. Keep it paused: the pre-pause weeks were 8 then 0 then 0 conversions on $2.1-2.6k/week."
     },
     {
       "flag_id": "F3",
-      "verdict": "dismiss",
-      "reason": "The Google spend spike was a planned-looking one-off (9/12-9/18, peak $6.3K/wk). CPA held at $19-21 vs $17-18, and spend is back to ~$4.2K/wk with CPA $16.5."
+      "verdict": "act",
+      "reason": "Email CPA is $27.57 over the last 3 weeks vs $18.63 earlier (+48%) on flat spend. Weekly conversions fell 19 to 6 since 10-12. Trimmed 15% ($40 to $34/day) and holdout test recommended."
     },
     {
       "flag_id": "F4",
+      "verdict": "dismiss",
+      "reason": "The Google spend spike of 9/12-9/18 was 1.72x median with CPA $20.56 vs $18.33. That is a planned-looking spike with little efficiency loss. Current Google CPA is $17.27 vs $17.66 earlier, ROAS 10.3."
+    },
+    {
+      "flag_id": "F5",
       "verdict": "watch",
-      "reason": "Direct is 48-56/week vs ~25-30 in early Sept, with $0 spend. It is fading from the 71 peak in the week of 10-26. Self-reported 'Asked ChatGPT' plus 'AI assistant' answers are 28% in the latest week, vs 4% in early Aug. The likely driver is untracked AI-assistant referrals, so no paid channel gets credit and no budget moves."
+      "reason": "Direct rose to 50-70/week in Oct-Nov with no paid spend behind it. Self-reports show AI-assistant plus ChatGPT answers at about 15-30%/week, while Meta and LinkedIn answers fall (Instagram/Facebook 19% to 7%). That points to an untracked AI/organic source, not paid. Direct fell to 32 in the latest partial week, so this is not yet a trend. Do not credit any paid channel for it."
     }
   ],
   "flags": [
@@ -51,11 +56,11 @@
       "since": "2026-10-02",
       "evidence": {
         "cpa_before": 60.14,
-        "cpa_after": 99.89,
-        "ratio": 1.66,
-        "days_after": 58
+        "cpa_after": 98.47,
+        "ratio": 1.64,
+        "days_after": 65
       },
-      "message": "meta CPA rose 1.7x, from $60 to $100, starting 2026-10-02.",
+      "message": "meta CPA rose 1.6x, from $60 to $98, starting 2026-10-02.",
       "id": "F1"
     },
     {
@@ -67,10 +72,24 @@
         "cpa_before": 147.61,
         "cpa_after": 2825.35,
         "ratio": 19.14,
-        "days_after": 43
+        "days_after": 50
       },
       "message": "linkedin CPA rose 19.1x, from $148 to $2825, starting 2026-10-17.",
       "id": "F2"
+    },
+    {
+      "rule": "cpa_level_shift",
+      "channel": "email",
+      "severity": "warning",
+      "since": "2026-11-20",
+      "evidence": {
+        "cpa_before": 19.47,
+        "cpa_after": 31.9,
+        "ratio": 1.64,
+        "days_after": 16
+      },
+      "message": "email CPA rose 1.6x, from $19 to $32, starting 2026-11-20.",
+      "id": "F3"
     },
     {
       "rule": "spend_spike",
@@ -86,26 +105,26 @@
         "cpa_ratio": 1.12
       },
       "message": "google_search spend jumped for 7 days (2026-09-12 to 2026-09-18); CPA held at $21 vs $18. Likely fine, confirm before acting.",
-      "id": "F3"
+      "id": "F4"
     },
     {
       "rule": "untracked_lift",
       "channel": "direct",
       "severity": "review",
-      "since": "2026-11-08",
+      "since": "2026-11-15",
       "evidence": {
         "direct_per_day_early": 1.5,
-        "direct_per_day_late": 7.4,
-        "ratio": 4.95,
-        "paid_spend_ratio": 0.73,
+        "direct_per_day_late": 7.2,
+        "ratio": 4.79,
+        "paid_spend_ratio": 0.72,
         "self_reported_ai_share_early": 0.055,
         "self_reported_ai_share_late": 0.236
       },
-      "message": "Direct conversions grew 5.0x (1.5 to 7.4/day) while paid spend moved 0.73x. Self-reported AI answers went from 6% to 24%. Something untracked is driving buyers.",
-      "id": "F4"
+      "message": "Direct conversions grew 4.8x (1.5 to 7.2/day) while paid spend moved 0.72x. Self-reported AI answers went from 6% to 24%. Something untracked is driving buyers.",
+      "id": "F5"
     }
   ],
-  "tool_calls": 11,
+  "tool_calls": 12,
   "tools_used": [
     "review_last_run",
     "get_overview",
@@ -115,6 +134,7 @@
     "compare_attribution",
     "get_self_reported",
     "drill_down",
+    "drill_down",
     "set_budget",
     "recommend_test",
     "write_memo"
@@ -122,12 +142,12 @@
   "label": "synthetic data",
   "data_range": [
     "2026-08-03",
-    "2026-11-28"
+    "2026-12-05"
   ],
   "budgets_after": {
     "google_search": 600,
     "meta": 340.0,
     "linkedin": 0.0,
-    "email": 40
+    "email": 34.0
   }
 }

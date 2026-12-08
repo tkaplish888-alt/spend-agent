@@ -6,11 +6,11 @@
     "since": "2026-10-02",
     "evidence": {
       "cpa_before": 60.14,
-      "cpa_after": 99.89,
-      "ratio": 1.66,
-      "days_after": 58
+      "cpa_after": 98.47,
+      "ratio": 1.64,
+      "days_after": 65
     },
-    "message": "meta CPA rose 1.7x, from $60 to $100, starting 2026-10-02.",
+    "message": "meta CPA rose 1.6x, from $60 to $98, starting 2026-10-02.",
     "id": "F1"
   },
   {
@@ -22,10 +22,24 @@
       "cpa_before": 147.61,
       "cpa_after": 2825.35,
       "ratio": 19.14,
-      "days_after": 43
+      "days_after": 50
     },
     "message": "linkedin CPA rose 19.1x, from $148 to $2825, starting 2026-10-17.",
     "id": "F2"
+  },
+  {
+    "rule": "cpa_level_shift",
+    "channel": "email",
+    "severity": "warning",
+    "since": "2026-11-20",
+    "evidence": {
+      "cpa_before": 19.47,
+      "cpa_after": 31.9,
+      "ratio": 1.64,
+      "days_after": 16
+    },
+    "message": "email CPA rose 1.6x, from $19 to $32, starting 2026-11-20.",
+    "id": "F3"
   },
   {
     "rule": "spend_spike",
@@ -41,22 +55,22 @@
       "cpa_ratio": 1.12
     },
     "message": "google_search spend jumped for 7 days (2026-09-12 to 2026-09-18); CPA held at $21 vs $18. Likely fine, confirm before acting.",
-    "id": "F3"
+    "id": "F4"
   },
   {
     "rule": "untracked_lift",
     "channel": "direct",
     "severity": "review",
-    "since": "2026-11-08",
+    "since": "2026-11-15",
     "evidence": {
       "direct_per_day_early": 1.5,
-      "direct_per_day_late": 7.4,
-      "ratio": 4.95,
-      "paid_spend_ratio": 0.73,
+      "direct_per_day_late": 7.2,
+      "ratio": 4.79,
+      "paid_spend_ratio": 0.72,
       "self_reported_ai_share_early": 0.055,
       "self_reported_ai_share_late": 0.236
     },
-    "message": "Direct conversions grew 5.0x (1.5 to 7.4/day) while paid spend moved 0.73x. Self-reported AI answers went from 6% to 24%. Something untracked is driving buyers.",
-    "id": "F4"
+    "message": "Direct conversions grew 4.8x (1.5 to 7.2/day) while paid spend moved 0.72x. Self-reported AI answers went from 6% to 24%. Something untracked is driving buyers.",
+    "id": "F5"
   }
 ]
